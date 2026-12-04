@@ -61,7 +61,7 @@ For files, use `publish_resource` with `brand`, `kind` and a `content` string. C
 
 - Markdown articles render as safe HTML and keep stable URLs.
 - Publish lowercase single-segment `.txt` and valid `.json` files on the workspace hostname. Custom files are limited to 32,768 UTF-8 bytes. Supported standard kinds include `app-ads`, `ads`, `robots`, `llms` and `security`. Validate third-party platform compatibility separately.
-- Free allows one workspace and three total published resources. Existing authorized edits still work at capacity. Market availability and Checkout state are published at [pricing](https://pagedrawer.com/api/pricing).
+- Free allows one workspace and ten total published resources. Launch allows three workspaces and fifty shared resources at USD $4.99 annually when available. Each workspace has a separate twenty-resource technical cap. Paid and Checkout are disabled. Existing authorized edits still work at capacity. Market availability and Checkout state are published at [pricing](https://pagedrawer.com/api/pricing).
 
 | Error | Recovery |
 |---|---|

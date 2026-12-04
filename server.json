@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pagedrawer/pagedrawer",
+  "title": "PageDrawer",
+  "description": "Publish Markdown, plain text and JSON from coding agents at stable public URLs.",
+  "version": "1.2.0",
+  "websiteUrl": "https://pagedrawer.com/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pagedrawer.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Required for workspace operations. Use a scoped key issued by the verified founder.",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {workspace_key}",
+          "variables": {
+            "workspace_key": {
+              "description": "PageDrawer workspace publishing key",
+              "isRequired": false,
+              "isSecret": true
+            }
+          }
+        },
+        {
+          "name": "User-Agent",
+          "description": "Identifies a PageDrawer integration to the edge. This header carries no authorization.",
+          "isRequired": false,
+          "value": "PageDrawer-MCP-Client/1.0"
+        }
+      ]
+    }
+  ]
+}

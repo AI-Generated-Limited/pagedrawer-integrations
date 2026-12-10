@@ -3,7 +3,11 @@
   "name": "com.pagedrawer/pagedrawer",
   "title": "PageDrawer",
   "description": "Publish Markdown, plain text and JSON from coding agents at stable public URLs.",
-  "version": "1.2.0",
+  "version": "1.2.1",
+  "repository": {
+    "url": "https://github.com/AI-Generated-Limited/pagedrawer-integrations",
+    "source": "github"
+  },
   "websiteUrl": "https://pagedrawer.com/docs",
   "remotes": [
     {

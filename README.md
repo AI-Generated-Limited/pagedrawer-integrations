@@ -1,14 +1,21 @@
-# PageDrawer agent integrations
+# Publish and maintain public documents from a coding agent
 
-Publish Markdown, plain text and JSON from your coding agent at stable public URLs.
+PageDrawer turns Markdown into a public page and serves text or JSON files from a workspace hostname. Keep the same URL as you ship updates. No site build or domain purchase is required.
 
-The founder signs in, verifies their email, accepts the agreements and creates a workspace. They issue a scoped publishing key under **Agent Access**. The agent uses that key privately to publish and update resources through REST or MCP.
+## Choose a workflow
 
-- [Connect Codex or Claude Code](docs/clients.md)
-- [Publish with REST or MCP](docs/publishing.md)
-- [Keep credentials private](docs/clients.md#credential-handling)
-- [Agent skill](SKILL.md) · [Copyable no-install instructions](https://pagedrawer.com/agent-instructions.txt)
+- **Release notes or documentation** — [connect Codex or Claude Code](docs/clients.md), read the existing source with `list_pages` and publish approved Markdown with `publish_page`. [First publication and next release](https://pagedrawer.com/publish-with-mcp)
+- **App Store or Google Play submission** — [prepare privacy and support links and check AdMob’s app-ads.txt requirements](https://pagedrawer.com/mobile-app-release). Hosting cannot guarantee verification or store approval.
+- **CI or concurrent editors** — [publish a raw JSON file or update a document with REST](docs/publishing.md). Use `If-None-Match: *` for a new resource and `If-Match` with the reviewed source ETag for an edit. MCP publication can replace existing content.
 
-Free includes **one workspace and ten published resources**. Launch includes **three workspaces and fifty shared resources** at USD $4.99 annually when available. The technical limit is twenty resources per workspace. Alternate URLs for one resource count once. Existing resources remain editable at the publication limit. Checkout is closed. [Current plans and availability](https://pagedrawer.com/pricing.html)
+## Access and limits
 
-This repository contains integration instructions and examples. [PageDrawer docs](https://pagedrawer.com/docs) · [OpenAPI](https://pagedrawer.com/openapi.json) · [MCP server card](https://pagedrawer.com/mcp/server-card)
+The founder signs in at [PageDrawer](https://pagedrawer.com/), verifies their email, accepts the agreements and creates a workspace. MCP initialization and tool discovery are anonymous. For workspace operations the owner issues a scoped key in **Agent Access**. [Keep credentials private](docs/clients.md#credential-handling). Confirm the returned URL without sending the key.
+
+Free is available worldwide with **one workspace and ten published resources**. Launch is **USD $4.99 annually** for three workspaces and fifty shared resources, with a maximum of twenty per workspace. Individuals and businesses in the United Kingdom, Hong Kong, Australia, New Zealand and Singapore can use Checkout subject to eligibility, including matching supported billing and card countries. Alternate URLs count once. Existing authorized edits can continue at the publication limit. Check [current plans](https://pagedrawer.com/pricing.html) and `billing_enabled` in [live availability](https://pagedrawer.com/api/pricing) before suggesting an upgrade.
+
+## Optional first-party skills
+
+Review the [PageDrawer publishing skill](SKILL.md) or [mobile release skill](skills/pagedrawer-mobile-release/SKILL.md) and follow [project installation](docs/clients.md#optional-project-skills). Skills supply instructions. You configure access separately. You can also use [plain text instructions](https://pagedrawer.com/agent-instructions.txt).
+
+[Documentation](https://pagedrawer.com/docs) · [OpenAPI](https://pagedrawer.com/openapi.json) · [MCP server card](https://pagedrawer.com/mcp/server-card) · [Integration examples](docs/publishing.md)

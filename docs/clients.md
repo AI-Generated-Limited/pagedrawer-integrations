@@ -48,6 +48,19 @@ For workspace access, use this entry in your project's `.mcp.json` with the same
 
 PageDrawer supports the documented remote HTTP and static bearer mechanism. For registry or client surfaces that require OAuth for protected tools, use direct configuration or REST. For no installation, use the [copyable instructions](https://pagedrawer.com/agent-instructions.txt). [Claude Code MCP configuration](https://code.claude.com/docs/en/mcp)
 
+## Optional project skills
+
+Choose the [document publishing skill](../SKILL.md) for release notes and document edits, or the [mobile release skill](../skills/pagedrawer-mobile-release/SKILL.md) for store URLs and seller files. Both are first-party PageDrawer instructions. Review the source at a trusted revision before copying it. Use a project you control and check for existing files first.
+
+| Skill | Codex project destination | Claude Code project destination |
+|---|---|---|
+| Document publishing | `.agents/skills/pagedrawer/SKILL.md` | `.claude/skills/pagedrawer/SKILL.md` |
+| Mobile release | `.agents/skills/pagedrawer-mobile-release/SKILL.md` | `.claude/skills/pagedrawer-mobile-release/SKILL.md` |
+
+Copy only the chosen SKILL.md into the matching folder. Start a fresh session in the project and inspect `/skills` in Codex or the slash menu in Claude Code. You can explicitly select `$pagedrawer` in Codex or `/pagedrawer` in Claude Code. Remove your project copy to uninstall it. The skill does not configure a server, supply a key or grant permission to publish. Availability elsewhere depends on the client and installation.
+
+[Codex skill locations](https://developers.openai.com/codex/skills) · [Claude Code skill locations](https://code.claude.com/docs/en/skills)
+
 ## Credential handling
 
 - Use a founder-issued workspace key for the required publishing scope. Keep the actual key in your local secret manager and process environment. Store only the variable reference in configuration.

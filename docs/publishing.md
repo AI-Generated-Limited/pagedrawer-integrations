@@ -1,5 +1,7 @@
 # Publish a resource
 
+Check the privately configured credential first with GET /api/credential or MCP get_credential_info. Confirm the intended application, workspace and required scopes. Reuse a suitable key. Ask the owner for only the missing grant or setup. Never substitute another application’s workspace. Only the owner creates workspaces and accepts agreements. Never request secrets or OTPs in chat. Return preferred_url (fallback url) after anonymous verification.
+
 The examples use placeholders for a workspace you own and a founder-authorized key already present in your shell. Run publication commands only when you intend the supplied content to become public. These curl snippets use a pipe to keep the bearer header out of curl's command-line arguments.
 
 ## REST

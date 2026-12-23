@@ -6,6 +6,8 @@ license: MIT
 
 # Mobile release links with PageDrawer
 
+Check the privately configured credential first with GET /api/credential or MCP get_credential_info. Confirm the intended application, workspace and required scopes. Reuse a suitable key. Ask the owner for only the missing grant or setup. Never substitute another application’s workspace. Only the owner creates workspaces and accepts agreements. Never request secrets or OTPs in chat. Return preferred_url (fallback url) after anonymous verification.
+
 First-party guidance from PageDrawer. Start with a local checklist. Publishing is optional. No store access or submission is included.
 
 1. Identify each app, platform, publisher and language. Compare actual SDKs and data flows to the owner-approved policy. Flag unknowns. Never invent legal text, seller IDs or support details. Ask the owner to resolve discrepancies. Keep credentials and review accounts private.

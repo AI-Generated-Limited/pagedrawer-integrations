@@ -1,6 +1,6 @@
 # Connect your coding agent
 
-Complete founder setup in [PageDrawer](https://pagedrawer.com/) and issue a scoped key under **Agent Access**. Agents can discover tools without signing in. Workspace reads and writes require the founder-issued key.
+Check the privately configured credential first with GET /api/credential or MCP get_credential_info. Confirm the intended application, workspace and required scopes. Reuse a suitable key. Ask the owner for only the missing grant or setup. Never substitute another application’s workspace. Only the owner creates workspaces and accepts agreements. Never request secrets or OTPs in chat. Return preferred_url (fallback url) after anonymous verification. Agents can discover tools without signing in. Workspace reads and writes require the founder-issued key.
 
 ## Codex
 

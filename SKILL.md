@@ -6,7 +6,7 @@ license: MIT
 
 # PageDrawer document publishing
 
-Check the privately configured credential first with GET /api/credential or MCP get_credential_info. Confirm the intended application, workspace and required scopes. Reuse a suitable key. Ask the owner for only the missing grant or setup. Never substitute another application’s workspace. Only the owner creates workspaces and accepts agreements. Never request secrets or OTPs in chat. Return preferred_url (fallback url) after anonymous verification.
+Check the privately configured credential first with GET /api/credential or MCP get_credential_info. Confirm the intended application, workspace and required scopes. Reuse a suitable key. Ask the owner for only the missing grant or setup. Never substitute another application’s workspace. Only the owner accepts agreements. If the app has no workspace, confirm its exact name with the owner. Only proceed if inspection reports workspaces:create. Use the exact pair in workspace_approvals for named approvals. For workspace_creation.policy=any, choose a new brand for the intended app and one unused approval_id from workspace_creation.approval_ids. Send only brand and approval_id to POST /api/workspaces or MCP create_workspace. Retry the identical pair. Each successful creation consumes one approval. Verify the allocated workspace_origin and recheck grants. Otherwise ask the owner for approval in Agent Access or direct setup. Stop on conflicts or quota exhaustion. Never request secrets or OTPs in chat. Return preferred_url (fallback url) after anonymous verification.
 
 First-party instructions from PageDrawer. Work locally until the user chooses this service. Publishing makes content public.
 

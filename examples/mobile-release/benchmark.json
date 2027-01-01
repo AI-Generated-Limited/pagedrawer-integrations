@@ -1,0 +1,4504 @@
+{
+  "study": "PD-AGENT-001",
+  "date": "2027-01-01",
+  "method": "Five local repeats per path with synthetic inputs. Cold sums setup and first per run. All times in milliseconds. No hosted speed inference. See README.md for action definitions and exclusions.",
+  "archive_sha256": "71582b07c1b0c47afa0b4d0316397edd1fdeccf456e3ed83c025f827d3fb4ef4",
+  "summary": [
+    {
+      "lane": "REST",
+      "phase": "setup",
+      "success": 5,
+      "n": 5,
+      "median": 1.969,
+      "min": 1.827,
+      "max": 64.832,
+      "actions": 6,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "first",
+      "success": 5,
+      "n": 5,
+      "median": 1.242,
+      "min": 1.159,
+      "max": 6.433,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "cold",
+      "success": 5,
+      "n": 5,
+      "median": 3.205,
+      "min": 2.986,
+      "max": 71.265,
+      "actions": 11,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "pack",
+      "success": 5,
+      "n": 5,
+      "median": 3.38,
+      "min": 2.871,
+      "max": 8.167,
+      "actions": 9,
+      "reads": 3,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "return",
+      "success": 5,
+      "n": 5,
+      "median": 1.181,
+      "min": 0.927,
+      "max": 3.299,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "second",
+      "success": 0,
+      "n": 5,
+      "median": 0.717,
+      "min": 0.65,
+      "max": 1.904,
+      "actions": 3,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "REST",
+      "phase": "entitled",
+      "success": 5,
+      "n": 5,
+      "median": 1.978,
+      "min": 1.822,
+      "max": 4.558,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "setup",
+      "success": 5,
+      "n": 5,
+      "median": 2.242,
+      "min": 1.629,
+      "max": 3.094,
+      "actions": 6,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "first",
+      "success": 5,
+      "n": 5,
+      "median": 2.069,
+      "min": 1.769,
+      "max": 3.696,
+      "actions": 8,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "cold",
+      "success": 5,
+      "n": 5,
+      "median": 4.311,
+      "min": 3.398,
+      "max": 6.79,
+      "actions": 14,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "pack",
+      "success": 5,
+      "n": 5,
+      "median": 3.97,
+      "min": 3.372,
+      "max": 6.367,
+      "actions": 9,
+      "reads": 3,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "return",
+      "success": 5,
+      "n": 5,
+      "median": 1.832,
+      "min": 1.244,
+      "max": 2.954,
+      "actions": 8,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "second",
+      "success": 0,
+      "n": 5,
+      "median": 0.809,
+      "min": 0.729,
+      "max": 2.588,
+      "actions": 3,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "MCP",
+      "phase": "entitled",
+      "success": 5,
+      "n": 5,
+      "median": 2.646,
+      "min": 2.075,
+      "max": 3.345,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "setup",
+      "success": 5,
+      "n": 5,
+      "median": 110.253,
+      "min": 73.686,
+      "max": 201.178,
+      "actions": 3,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "first",
+      "success": 5,
+      "n": 5,
+      "median": 110.759,
+      "min": 76.039,
+      "max": 143.929,
+      "actions": 6,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "cold",
+      "success": 5,
+      "n": 5,
+      "median": 221.012,
+      "min": 153.033,
+      "max": 339.697,
+      "actions": 9,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "pack",
+      "success": 5,
+      "n": 5,
+      "median": 121.185,
+      "min": 98.873,
+      "max": 194.775,
+      "actions": 12,
+      "reads": 3,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "return",
+      "success": 5,
+      "n": 5,
+      "median": 100.771,
+      "min": 78.741,
+      "max": 131.492,
+      "actions": 7,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Git",
+      "phase": "second",
+      "success": 5,
+      "n": 5,
+      "median": 134.131,
+      "min": 112.122,
+      "max": 159.323,
+      "actions": 9,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "setup",
+      "success": 5,
+      "n": 5,
+      "median": 0.15,
+      "min": 0.108,
+      "max": 3.303,
+      "actions": 1,
+      "reads": 0,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "first",
+      "success": 5,
+      "n": 5,
+      "median": 0.456,
+      "min": 0.391,
+      "max": 1.423,
+      "actions": 4,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "cold",
+      "success": 5,
+      "n": 5,
+      "median": 0.616,
+      "min": 0.499,
+      "max": 4.726,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "pack",
+      "success": 5,
+      "n": 5,
+      "median": 0.817,
+      "min": 0.756,
+      "max": 1.668,
+      "actions": 10,
+      "reads": 3,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "return",
+      "success": 5,
+      "n": 5,
+      "median": 0.569,
+      "min": 0.457,
+      "max": 0.702,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    },
+    {
+      "lane": "Folder",
+      "phase": "second",
+      "success": 5,
+      "n": 5,
+      "median": 0.396,
+      "min": 0.344,
+      "max": 1.067,
+      "actions": 5,
+      "reads": 1,
+      "retry": 0
+    }
+  ],
+  "node": "v24.15.0",
+  "repeats": 5,
+  "rows": [
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 64.832
+    },
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 6.433
+    },
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "pack",
+      "actions": [
+        [
+          "GET /api/workspaces/orbit-test/pages/support",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/support",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/home",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/home",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/resources/app-ads",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/resources/app-ads",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 8.167
+    },
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.229
+    },
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 1.904
+    },
+    {
+      "lane": "REST",
+      "id": 0,
+      "phase": "entitled",
+      "actions": [
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/moon-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/moon-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 4.558
+    },
+    {
+      "lane": "Git",
+      "id": 0,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 195.768
+    },
+    {
+      "lane": "Git",
+      "id": 0,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 143.929
+    },
+    {
+      "lane": "Git",
+      "id": 0,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/support.html",
+        "https://orbit-test.git.test/home.html",
+        "https://orbit-test.git.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 154.622
+    },
+    {
+      "lane": "Git",
+      "id": 0,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 131.492
+    },
+    {
+      "lane": "Git",
+      "id": 0,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 158.123
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.094
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.696
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "pack",
+      "actions": [
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_resources",
+          200,
+          404
+        ],
+        [
+          "publish_resource",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 6.367
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          200
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.954
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "create_workspace",
+          200,
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 1.247
+    },
+    {
+      "lane": "MCP",
+      "id": 0,
+      "phase": "entitled",
+      "actions": [
+        [
+          "create_workspace",
+          200,
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.345
+    },
+    {
+      "lane": "Folder",
+      "id": 0,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.303
+    },
+    {
+      "lane": "Folder",
+      "id": 0,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.423
+    },
+    {
+      "lane": "Folder",
+      "id": 0,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/support.html",
+        "https://orbit-test.folder.test/home.html",
+        "https://orbit-test.folder.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.668
+    },
+    {
+      "lane": "Folder",
+      "id": 0,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.702
+    },
+    {
+      "lane": "Folder",
+      "id": 0,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 1.067
+    },
+    {
+      "lane": "Git",
+      "id": 1,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 110.253
+    },
+    {
+      "lane": "Git",
+      "id": 1,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 110.759
+    },
+    {
+      "lane": "Git",
+      "id": 1,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/support.html",
+        "https://orbit-test.git.test/home.html",
+        "https://orbit-test.git.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 121.185
+    },
+    {
+      "lane": "Git",
+      "id": 1,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 87.7
+    },
+    {
+      "lane": "Git",
+      "id": 1,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 112.806
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.172
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.936
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "pack",
+      "actions": [
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_resources",
+          200,
+          404
+        ],
+        [
+          "publish_resource",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.83
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          200
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.276
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "create_workspace",
+          200,
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.729
+    },
+    {
+      "lane": "MCP",
+      "id": 1,
+      "phase": "entitled",
+      "actions": [
+        [
+          "create_workspace",
+          200,
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.276
+    },
+    {
+      "lane": "Folder",
+      "id": 1,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.169
+    },
+    {
+      "lane": "Folder",
+      "id": 1,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.456
+    },
+    {
+      "lane": "Folder",
+      "id": 1,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/support.html",
+        "https://orbit-test.folder.test/home.html",
+        "https://orbit-test.folder.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.792
+    },
+    {
+      "lane": "Folder",
+      "id": 1,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.457
+    },
+    {
+      "lane": "Folder",
+      "id": 1,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 0.367
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.963
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.242
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "pack",
+      "actions": [
+        [
+          "GET /api/workspaces/orbit-test/pages/support",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/support",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/home",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/home",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/resources/app-ads",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/resources/app-ads",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.38
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.005
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.65
+    },
+    {
+      "lane": "REST",
+      "id": 1,
+      "phase": "entitled",
+      "actions": [
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/moon-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/moon-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.978
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.629
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.769
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "pack",
+      "actions": [
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_resources",
+          200,
+          404
+        ],
+        [
+          "publish_resource",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.372
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          200
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.244
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "create_workspace",
+          200,
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.743
+    },
+    {
+      "lane": "MCP",
+      "id": 2,
+      "phase": "entitled",
+      "actions": [
+        [
+          "create_workspace",
+          200,
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.075
+    },
+    {
+      "lane": "Folder",
+      "id": 2,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.143
+    },
+    {
+      "lane": "Folder",
+      "id": 2,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.41
+    },
+    {
+      "lane": "Folder",
+      "id": 2,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/support.html",
+        "https://orbit-test.folder.test/home.html",
+        "https://orbit-test.folder.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.817
+    },
+    {
+      "lane": "Folder",
+      "id": 2,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.569
+    },
+    {
+      "lane": "Folder",
+      "id": 2,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 0.396
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.827
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.159
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "pack",
+      "actions": [
+        [
+          "GET /api/workspaces/orbit-test/pages/support",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/support",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/home",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/home",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/resources/app-ads",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/resources/app-ads",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.871
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.181
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.717
+    },
+    {
+      "lane": "REST",
+      "id": 2,
+      "phase": "entitled",
+      "actions": [
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/moon-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/moon-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.938
+    },
+    {
+      "lane": "Git",
+      "id": 2,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 73.686
+    },
+    {
+      "lane": "Git",
+      "id": 2,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 79.347
+    },
+    {
+      "lane": "Git",
+      "id": 2,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/support.html",
+        "https://orbit-test.git.test/home.html",
+        "https://orbit-test.git.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 98.873
+    },
+    {
+      "lane": "Git",
+      "id": 2,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 78.741
+    },
+    {
+      "lane": "Git",
+      "id": 2,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 112.122
+    },
+    {
+      "lane": "Folder",
+      "id": 3,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.108
+    },
+    {
+      "lane": "Folder",
+      "id": 3,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.391
+    },
+    {
+      "lane": "Folder",
+      "id": 3,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/support.html",
+        "https://orbit-test.folder.test/home.html",
+        "https://orbit-test.folder.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.756
+    },
+    {
+      "lane": "Folder",
+      "id": 3,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.532
+    },
+    {
+      "lane": "Folder",
+      "id": 3,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 0.344
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.969
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.188
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "pack",
+      "actions": [
+        [
+          "GET /api/workspaces/orbit-test/pages/support",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/support",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/home",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/home",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/resources/app-ads",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/resources/app-ads",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.004
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.927
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.657
+    },
+    {
+      "lane": "REST",
+      "id": 3,
+      "phase": "entitled",
+      "actions": [
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/moon-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/moon-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.822
+    },
+    {
+      "lane": "Git",
+      "id": 3,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 78.391
+    },
+    {
+      "lane": "Git",
+      "id": 3,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 76.039
+    },
+    {
+      "lane": "Git",
+      "id": 3,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/support.html",
+        "https://orbit-test.git.test/home.html",
+        "https://orbit-test.git.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 100.106
+    },
+    {
+      "lane": "Git",
+      "id": 3,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 100.771
+    },
+    {
+      "lane": "Git",
+      "id": 3,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 134.131
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.995
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.27
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "pack",
+      "actions": [
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_resources",
+          200,
+          404
+        ],
+        [
+          "publish_resource",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 4.721
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          200
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.867
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "create_workspace",
+          200,
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 2.588
+    },
+    {
+      "lane": "MCP",
+      "id": 3,
+      "phase": "entitled",
+      "actions": [
+        [
+          "create_workspace",
+          200,
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.014
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.048
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.692
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "pack",
+      "actions": [
+        [
+          "GET /api/workspaces/orbit-test/pages/support",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/support",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/home",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/home",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/resources/app-ads",
+          404
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/resources/app-ads",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 4.812
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "PUT /api/workspaces/orbit-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.299
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 1.447
+    },
+    {
+      "lane": "REST",
+      "id": 4,
+      "phase": "entitled",
+      "actions": [
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "GET /api/credential",
+          200
+        ],
+        [
+          "GET /api/workspaces/moon-test/pages/privacy",
+          404
+        ],
+        [
+          "PUT /api/workspaces/moon-test/pages/privacy",
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.86
+    },
+    {
+      "lane": "Git",
+      "id": 4,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 201.178
+    },
+    {
+      "lane": "Git",
+      "id": 4,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 136.324
+    },
+    {
+      "lane": "Git",
+      "id": 4,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/support.html",
+        "https://orbit-test.git.test/home.html",
+        "https://orbit-test.git.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 194.775
+    },
+    {
+      "lane": "Git",
+      "id": 4,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 126.154
+    },
+    {
+      "lane": "Git",
+      "id": 4,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "git init",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "git add",
+          0
+        ],
+        [
+          "git commit",
+          0
+        ],
+        [
+          "git push",
+          0
+        ],
+        [
+          "git show",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.git.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 159.323
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "setup",
+      "actions": [
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/auth/request",
+          200
+        ],
+        [
+          "POST /api/auth/verify",
+          200
+        ],
+        [
+          "GET /api/me",
+          200
+        ],
+        [
+          "POST /api/workspaces",
+          201
+        ],
+        [
+          "POST /api/agent-credentials",
+          201
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.242
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "first",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.069
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "pack",
+      "actions": [
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "list_resources",
+          200,
+          404
+        ],
+        [
+          "publish_resource",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/support",
+        "https://orbit-test.pagedrawer.test/home",
+        "https://orbit-test.pagedrawer.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 3.97
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "return",
+      "actions": [
+        [
+          "GET /api/pricing",
+          200
+        ],
+        [
+          "initialize",
+          200
+        ],
+        [
+          "notifications/initialized",
+          202
+        ],
+        [
+          "tools/list",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          200
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 1.832
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "second",
+      "actions": [
+        [
+          "POST /api/agent-credentials/id",
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "create_workspace",
+          200,
+          402
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "plan limit",
+      "ms": 0.809
+    },
+    {
+      "lane": "MCP",
+      "id": 4,
+      "phase": "entitled",
+      "actions": [
+        [
+          "create_workspace",
+          200,
+          200
+        ],
+        [
+          "get_credential_info",
+          200,
+          200
+        ],
+        [
+          "list_pages",
+          200,
+          404
+        ],
+        [
+          "publish_page",
+          200,
+          200
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.pagedrawer.test/privacy"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 2.646
+    },
+    {
+      "lane": "Folder",
+      "id": 4,
+      "phase": "setup",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ]
+      ],
+      "reads": [],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.15
+    },
+    {
+      "lane": "Folder",
+      "id": 4,
+      "phase": "first",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.466
+    },
+    {
+      "lane": "Folder",
+      "id": 4,
+      "phase": "pack",
+      "actions": [
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/support.html",
+        "https://orbit-test.folder.test/home.html",
+        "https://orbit-test.folder.test/app-ads.txt"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.911
+    },
+    {
+      "lane": "Folder",
+      "id": 4,
+      "phase": "return",
+      "actions": [
+        [
+          "review",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://orbit-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "ok",
+      "ms": 0.602
+    },
+    {
+      "lane": "Folder",
+      "id": 4,
+      "phase": "second",
+      "actions": [
+        [
+          "prepare source",
+          0
+        ],
+        [
+          "write",
+          0
+        ],
+        [
+          "stage folder",
+          0
+        ],
+        [
+          "read staged file",
+          0
+        ],
+        [
+          "anonymous read",
+          200
+        ]
+      ],
+      "reads": [
+        "https://moon-test.folder.test/privacy.html"
+      ],
+      "retries": 0,
+      "status": "local host only",
+      "ms": 0.426
+    }
+  ]
+}

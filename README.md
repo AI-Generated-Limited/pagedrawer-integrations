@@ -2,6 +2,12 @@
 
 PageDrawer turns Markdown into a public page and serves text or JSON files from a workspace hostname. Keep the same URL as you ship updates. No site build or domain purchase is required.
 
+## Release a mobile app without setting up a site
+
+[Run the two-page example offline](examples/mobile-release/README.md). Start with approved privacy and support Markdown. Check the public links, then update the same address with a reviewed revision. The example includes [Putcue’s first-party release record](examples/mobile-release/putcue.json) and a [store checklist](examples/mobile-release/CHECKLIST.md). Ai Generated Limited operates both products.
+
+Live writes require owner authorization and a private workspace key. Published pages have no default expiry. Keep source copies and check the [service terms](https://pagedrawer.com/legal.html). Use REST for conditional edits. The standard MCP publish tool can replace the whole page.
+
 ## Choose a workflow
 
 - **Release notes or documentation** — [connect Codex or Claude Code](docs/clients.md), read the existing source with `list_pages` and publish approved Markdown with `publish_page`. [First publication and next release](https://pagedrawer.com/publish-with-mcp)

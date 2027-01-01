@@ -1,0 +1,96 @@
+{
+  "ownership": "Ai Generated Limited operates Putcue and PageDrawer. First-party example.",
+  "method": "Historical REST receipts and signed-out visible text checks. Source SHA-256 uses UTF-8 JSON with sorted content and title, Python json.dumps defaults, Markdown heading removed from the title. Counts are nonblank source lines found in normalized visible text. Later checks use a separate hash of the full HTML response.",
+  "observations": [
+    {
+      "change": "iPhone",
+      "source_sha256": "5b63b2e354272614c64ddf0fd5f8dc409f56069c41c59ef8d21a514bfe2980bb",
+      "url": "https://putcue.pagedrawer.com/privacy",
+      "utc": "2026-12-30T01:11:07.523819+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 14
+    },
+    {
+      "change": "iPhone",
+      "source_sha256": "4773192c82416900aa024cd67bfd8ea6080b5306884d75f616de14add1488f99",
+      "url": "https://putcue.pagedrawer.com/support",
+      "utc": "2026-12-30T01:11:07.663988+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 14
+    },
+    {
+      "change": "iPhone backup clarification",
+      "source_sha256": "1e7e8e888e00986b9b95b209a4d4ff34e9caacbce95076dbe13968ba9532d3c9",
+      "url": "https://putcue.pagedrawer.com/privacy",
+      "utc": "2026-12-30T01:53:14.491404+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 16
+    },
+    {
+      "change": "iPhone backup clarification",
+      "source_sha256": "8f1f22eb34df7d2d78309c000c9fbc4d7909135493793b90ef4eb5d6fa952f70",
+      "url": "https://putcue.pagedrawer.com/support",
+      "utc": "2026-12-30T01:53:14.629474+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 17
+    },
+    {
+      "change": "Android instructions",
+      "source_sha256": "d6a47cdc6ab6c4446db4b20537f631a48160b7d5d65d70a63bc2cfcff46633c4",
+      "url": "https://putcue.pagedrawer.com/privacy",
+      "utc": "2026-12-30T06:25:07.492825+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 21
+    },
+    {
+      "change": "Android instructions",
+      "source_sha256": "d31274b833b51664e4ff766bae4a6f1e026061284cd87101a61594eeeddb31b7",
+      "url": "https://putcue.pagedrawer.com/support",
+      "utc": "2026-12-30T06:25:07.624774+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 24
+    },
+    {
+      "change": "Android backup guidance",
+      "source_sha256": "92c613a3bee9d84b151042b5759269f695aa2b77e1fdc933c2c49a5efc28c7f3",
+      "url": "https://putcue.pagedrawer.com/privacy",
+      "utc": "2026-12-30T10:44:14.458596+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 25
+    },
+    {
+      "change": "Android backup guidance",
+      "source_sha256": "7f409f1d666e00996e8c2212bf569338075247d43b65ba2c89c46d184af92357",
+      "url": "https://putcue.pagedrawer.com/support",
+      "utc": "2026-12-30T10:44:14.571068+00:00",
+      "http": 200,
+      "authenticated": false,
+      "visibleBlocksMatched": 29
+    }
+  ],
+  "follow_up": [
+    {
+      "url": "https://putcue.pagedrawer.com/privacy",
+      "utc": "2027-01-01T05:08:46.278663+00:00",
+      "status": 200,
+      "sha256": "d2876d7f5a3797d32e5a6041653ecfcda9584116e17ecdc2ad195233bdfb3f86",
+      "blocks": 25,
+      "matched": 25
+    },
+    {
+      "url": "https://putcue.pagedrawer.com/support",
+      "utc": "2027-01-01T05:08:46.421832+00:00",
+      "status": 200,
+      "sha256": "1a68bc98e0428fdc9e93617e4437756534684588e75c2972ca0a694a38152267",
+      "blocks": 29,
+      "matched": 29
+    }
+  ]
+}

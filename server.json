@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.pagedrawer/pagedrawer",
   "title": "PageDrawer",
-  "description": "Publish Markdown, plain text and JSON from coding agents at stable public URLs.",
-  "version": "1.2.1",
+  "description": "Publish app privacy and support pages at stable URLs with an owner-issued key. No site build.",
+  "version": "1.2.2",
   "repository": {
     "url": "https://github.com/AI-Generated-Limited/pagedrawer-integrations",
     "source": "github"
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Required for workspace operations. Use a scoped key issued by the verified founder.",
+          "description": "Anonymous tool discovery is available. Workspace operations require a private bearer key with the right grant and scopes. Never paste the key into a prompt.",
           "isRequired": false,
           "isSecret": true,
           "value": "Bearer {workspace_key}",
